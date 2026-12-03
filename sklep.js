@@ -1,5 +1,5 @@
 (function(){
- var PR={creme:{n:'Alchemy Crème',c:399,p:'50 ml',i:'img/creme-480.webp',u:'alchemy-creme.html'},serum:{n:'Alchemy Sérum',c:349,p:'30 ml',i:'img/serum-480.webp',u:'alchemy-serum.html'},elixir:{n:'Alchemy Élixir',c:299,p:'30 ml',i:'img/elixir-480.webp',u:'alchemy-elixir.html'},rytual:{n:'Cały rytuał Alchemy',c:890,p:'Crème 50 ml, Sérum 30 ml, Élixir 30 ml (15% mniej niż osobno)',i:'img/zestaw-480.webp',u:'rytual.html'}};
+ var PR={creme:{n:'Alchemy Crème',c:399,p:'50 ml',i:'img/creme-480.webp',u:'alchemy-creme.html'},serum:{n:'Alchemy Sérum',c:349,p:'30 ml',i:'img/serum-480.webp',u:'alchemy-serum.html'},elixir:{n:'Alchemy Élixir',c:299,p:'30 ml',i:'img/elixir-480.webp',u:'alchemy-elixir.html'},rytual:{n:'Cały rytuał Alchemy',c:890,p:'3 produkty, -15%',i:'img/zestaw-480.webp',u:'rytual.html'}};
  var K={};
  function wczytaj(){try{K=JSON.parse(localStorage.getItem('cv_kosz')||'{}')||{}}catch(e){K={}}}
  function zapisz(){try{localStorage.setItem('cv_kosz',JSON.stringify(K))}catch(e){}licznik()}
