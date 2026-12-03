@@ -3,13 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Cudovero - polskie kosmetyki premium do twarzy | podgląd koncepcji</title>
-<meta name="description" content="Podgląd koncepcji nowej strony głównej sklepu Cudovero: kolekcja Alchemy - Crème, Sérum i Élixir, pełny skład i badania.">
-<meta name="robots" content="noindex,nofollow">
+<title>Cudovero - polskie kosmetyki premium do twarzy, linia Alchemy</title>
+<meta name="description" content="Kompletna pielęgnacja twarzy w trzech krokach: Alchemy Crème, Sérum i Élixir. Pełne INCI, badania i prosty rytuał. Skóra. Od nowa.">
+<meta name="robots" content="noindex, nofollow" data-podglad>
 <link rel="icon" href="data:,">
 <link rel="preload" href="fonts/hanken.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="img/creme-model-800.webp" imagesrcset="img/creme-model-520.webp 520w, img/creme-model-800.webp 800w, img/creme-model-1024.webp 1024w" imagesizes="(min-width:900px) 34vw, 67vh" fetchpriority="high">
+<link rel="preload" as="image" media="(min-width:900px)" imagesrcset="img/z/hero-1280.webp 1280w, img/z/hero-1920.webp 1920w, img/z/hero-2560.webp 2560w" imagesizes="68vw" fetchpriority="high">
+<link rel="preload" as="image" media="(max-width:899px)" imagesrcset="img/z/hero-m-540.webp 540w, img/z/hero-m-828.webp 828w, img/z/hero-m-1170.webp 1170w" imagesizes="100vw" fetchpriority="high">
 <style>
+@font-face{font-family:Hanken;src:url(fonts/hanken.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Hanken fb";src:local("Arial");size-adjust:97%}
+
 @font-face{font-family:Hanken;src:url(fonts/hanken.woff2) format("woff2");font-weight:400 700;font-display:swap}
 @font-face{font-family:"Hanken fb";src:local("Arial");size-adjust:97%}
 :root{--grafit:#1E201F;--tekst:#2A2D2B;--szary:#5E6560;--logo:#6F767C;--linia:#DCDEDA;--jasny:#F1F2F0;--bialy:#fff;--oliwka:#465340;--oliwka2:#38432F;--serum:#8FAFD3;--elixir:#CDB45E;--creme:#B9BDB4;--k:1240px;--m:clamp(16px,4vw,48px)}
@@ -61,38 +65,6 @@ p{margin:0}
  .nag .k{height:60px}
  .logo img{height:38px}
 }
-
-/* hero */
-.hero{position:relative;height:calc(100svh - 104px);min-height:560px;max-height:980px;display:grid;grid-template-columns:repeat(3,1fr);background:var(--jasny);overflow:hidden}
-.hero figure{margin:0;position:relative;overflow:hidden}
-.hero figure img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,22,21,0) 38%,rgba(20,22,21,.62) 78%,rgba(20,22,21,.78) 100%);pointer-events:none}
-.hero-tekst{position:absolute;left:0;right:0;bottom:0;z-index:2;color:#fff}
-.hero-tekst .k{padding-bottom:clamp(32px,6vh,72px)}
-.hero h1{color:#fff;font-size:clamp(34px,4.4vw,68px);max-width:15ch;font-weight:500}
-.hero h1 small{display:block;font-size:.5em;letter-spacing:0;font-weight:400;margin-top:14px;opacity:.92;max-width:34ch;line-height:1.25}
-.hero-opis{font-size:clamp(16px,1.3vw,19px);max-width:46ch;margin-top:18px;color:#EEF0ED}
-.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;align-items:center}
-.hero-ocena{margin-top:18px;font-size:15px;color:#E4E7E2}
-.hero-ocena .gw{color:#fff}
-.hero .etyk{position:absolute;top:24px;left:24px;z-index:2;display:flex;align-items:center;gap:10px;color:var(--grafit);font-size:15px;font-weight:600;background:rgba(255,255,255,.88);padding:8px 12px;border-radius:2px}
-.hero .etyk .kreska.pion{height:16px}
-@media (max-width:899px){
- .hero{grid-template-columns:1fr;height:auto;min-height:calc(100svh - 96px);max-height:none;display:flex;flex-direction:column;justify-content:flex-end}
- .hero figure{position:absolute;inset:0}
- .hero figure.boczne{display:none}
- .hero::after{background:linear-gradient(180deg,rgba(20,22,21,0) 20%,rgba(20,22,21,.55) 52%,rgba(20,22,21,.82) 100%)}
- .hero-tekst{position:relative;padding-top:180px}
- .hero-tekst .k{padding-bottom:28px}
- .hero h1{font-size:clamp(30px,8.4vw,40px)}
- .hero h1 small{font-size:18px;margin-top:10px}
- .hero-opis{font-size:16px;margin-top:12px}
- .hero-cta{margin-top:24px;flex-direction:column;align-items:stretch}
- .hero-cta .btn{width:100%}
- .hero-ocena{margin-top:14px;font-size:14px}
- .hero .etyk{top:14px;left:14px;font-size:14px}
-}
-@media (max-width:899px) and (max-height:700px){.hero-opis{display:block}.hero-tekst{padding-top:120px}.hero h1{font-size:30px}.hero h1 small{font-size:17px}}
 
 /* sekcje */
 .sek{padding:clamp(64px,9vw,128px) 0}
@@ -204,6 +176,173 @@ p{margin:0}
 .stopka a:hover{color:#fff}
 .stopka .dol{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:56px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);font-size:14px}
 @media (max-width:899px){.stopka .gora{grid-template-columns:1fr 1fr;gap:32px 20px}.stopka .gora>div:first-child{grid-column:1/-1}}
+/* --- rozbudowa 03.12 --- */
+:root{--czerwien:#5E0A16;--czerwien2:#7A0E1F}
+.menu a.akt{border-color:var(--grafit);font-weight:600}
+@media (max-width:980px){.menu a.akt{border-bottom:1px solid var(--linia);color:var(--oliwka)}}
+.btn-czerw{background:#fff;color:var(--czerwien)}.btn-czerw:hover{background:#F6E9EB}
+.btn-obrys-j{border-color:rgba(255,255,255,.8);color:#fff;background:transparent}.btn-obrys-j:hover{background:#fff;color:var(--czerwien)}
+/* hero glowna */
+.hero{position:relative;background:var(--czerwien);color:#fff;overflow:hidden}
+.hero picture,.hero picture img{display:block}
+@media (min-width:900px){
+ .hero{height:calc(100svh - 104px);min-height:620px;max-height:1040px;display:flex;align-items:center;background:linear-gradient(180deg,#5A0712,#6E0B1C)}
+ .hero picture{position:absolute;top:0;bottom:0;right:0;width:52%}
+ .hero picture img{width:100%;height:100%;object-fit:cover;object-position:30% 70%}
+ .hero picture::before{content:"";position:absolute;inset:0 auto 0 0;width:34%;z-index:1;background:linear-gradient(90deg,#640A17 0%,rgba(100,10,23,.6) 35%,rgba(100,10,23,0))}
+ .hero .k{position:relative;z-index:2;width:100%;max-width:none;margin:0;padding-left:max(var(--m),calc((100vw - 1440px)/2 + var(--m)))}
+ .hero-tresc{max-width:min(600px,calc(48vw - max(var(--m),calc((100vw - 1440px)/2 + var(--m))) - 40px))}
+}
+.hero-marka{font-size:14px;letter-spacing:.12em;color:#F3DADD;margin-bottom:18px}
+.hero h1{color:#fff;font-size:clamp(34px,3.9vw,62px);font-weight:500;line-height:1.06}
+.hero-pod{font-size:clamp(19px,1.6vw,24px);margin-top:14px;color:#FBEFF1}
+.hero-opis{font-size:16.5px;line-height:1.6;color:#F6E4E7;margin-top:18px;max-width:54ch}
+.hero-haslo{font-size:clamp(22px,2vw,30px);font-weight:500;margin-top:22px;color:#fff;display:flex;align-items:center;gap:14px}
+.hero-haslo .kreska{width:40px;height:2px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero-ocena{margin-top:18px;font-size:15px;color:#F3DADD}.hero-ocena .gw{color:#fff}
+@media (max-width:899px){
+ .hero picture{position:relative}
+ .hero picture img{width:100%;height:min(118vw,52svh);object-fit:cover;object-position:50% 88%}
+ .hero picture::after{content:"";position:absolute;left:0;right:0;bottom:0;height:45%;background:linear-gradient(180deg,rgba(94,10,22,0),var(--czerwien))}
+ .hero .k{position:relative;z-index:2;margin-top:-64px;padding-bottom:28px}
+ .hero-marka{font-size:12.5px;margin-bottom:10px}
+ .hero h1{font-size:clamp(27px,7.6vw,34px)}
+ .hero-pod{font-size:17px;margin-top:8px}
+ .hero-haslo{font-size:20px;margin-top:12px}
+ .hero-cta{margin-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+ .hero-cta .btn{padding:0 10px;font-size:15px;min-height:50px;text-align:center;line-height:1.2}
+ .hero-opis{order:9;margin-top:22px;font-size:15.5px}
+ .hero-tresc{display:flex;flex-direction:column}
+ .hero-ocena{font-size:14px;margin-top:12px}
+}
+/* naglowek podstrony */
+.podnag{background:var(--jasny);padding:clamp(28px,4vw,56px) 0 clamp(28px,4vw,52px);border-bottom:1px solid var(--linia)}
+.okruchy{font-size:14px;color:var(--szary);margin-bottom:14px}.okruchy a{text-decoration:none}.okruchy a:hover{text-decoration:underline}
+.podnag h1{font-size:clamp(32px,4.4vw,60px)}
+.podnag p.lead{max-width:60ch;color:var(--szary);font-size:clamp(17px,1.3vw,19px);margin-top:16px}
+/* baner zdjeciowy podstron */
+.baner{position:relative;color:#fff;background:var(--czerwien);overflow:hidden}
+.baner img{width:100%;height:clamp(320px,46vw,620px);object-fit:cover;object-position:50% 70%}
+.baner .tx{position:absolute;inset:auto 0 0 0;padding:clamp(24px,4vw,56px) 0;background:linear-gradient(180deg,rgba(38,0,6,0),rgba(38,0,6,.72))}
+.baner h1,.baner h2{color:#fff}
+.baner p{max-width:56ch;color:#F6E4E7;margin-top:10px}
+@media (max-width:899px){.baner img{height:auto;aspect-ratio:3/4}}
+/* paczka swiateczna */
+.paczka{background:var(--czerwien);color:#F6E4E7}
+.paczka .k{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);align-items:center}
+.paczka h2{color:#fff}
+.paczka figure{margin:0}.paczka figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.paczka .rab{display:flex;align-items:baseline;gap:16px;margin:26px 0 8px;flex-wrap:wrap}
+.paczka .rab b{font-size:clamp(48px,6vw,84px);font-weight:500;color:#fff;line-height:1;letter-spacing:-.03em}
+.paczka ul{list-style:none;padding:0;margin:22px 0 30px;border-top:1px solid rgba(255,255,255,.22)}
+.paczka li{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.22);display:flex;gap:14px;align-items:center}
+.paczka li .kreska{width:18px;height:2px;color:#fff}
+@media (max-width:899px){.paczka .k{grid-template-columns:1fr}.paczka .btn{width:100%}}
+/* filary */
+.filary{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--linia);border-left:1px solid var(--linia)}
+.filar{padding:30px 28px 32px;border-right:1px solid var(--linia);border-bottom:1px solid var(--linia);display:flex;flex-direction:column;gap:12px;background:#fff}
+.filar .nr{font-size:15px;font-weight:600;color:var(--szary);display:flex;align-items:center;gap:12px}
+.filar .nr .kreska.pion{height:18px;color:var(--oliwka)}
+.filar p{color:var(--szary);font-size:16px}
+.filar a{margin-top:auto;font-weight:600;font-size:15px;color:var(--grafit)}
+@media (max-width:980px){.filary{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.filary{grid-template-columns:1fr}}
+/* karta produktu */
+.karta{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,80px);align-items:start;padding:clamp(24px,4vw,56px) 0 clamp(56px,7vw,96px)}
+.galeria{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.galeria img{width:100%;aspect-ratio:3/4;object-fit:cover;background:#fff}
+.galeria img.pak{object-fit:contain;border:1px solid var(--linia)}
+.galeria .duze{grid-column:1/-1;aspect-ratio:1/1}
+.kupno{position:sticky;top:96px}
+.kupno .por{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--szary);font-weight:600;margin-bottom:12px}
+.kupno h1{font-size:clamp(34px,3.6vw,52px)}
+.kupno .lead{font-size:20px;color:var(--grafit);margin-top:12px}
+.kupno .op{color:var(--szary);margin-top:8px}
+.kupno .cena{font-size:34px;display:block;margin:22px 0 4px}
+.kupno .kosz{display:flex;gap:10px;margin-top:18px}
+.ilosc{display:flex;border:1.5px solid var(--grafit);border-radius:2px}
+.ilosc button{width:44px;background:none;border:0;font-size:20px;cursor:pointer;color:var(--grafit)}
+.ilosc span{min-width:34px;display:grid;place-items:center;font-weight:600}
+.kupno .kosz .btn{flex:1}
+.info{margin-top:22px;border-top:1px solid var(--linia);font-size:15px;color:var(--szary)}
+.info div{padding:12px 0;border-bottom:1px solid var(--linia);display:flex;gap:12px;align-items:center}
+.info .kreska{width:14px;height:2px;color:var(--oliwka)}
+details.akord{border-bottom:1px solid var(--linia)}
+details.akord summary{cursor:pointer;list-style:none;padding:18px 0;font-weight:600;color:var(--grafit);display:flex;justify-content:space-between;font-size:17px}
+details.akord summary::-webkit-details-marker{display:none}
+details.akord summary::after{content:"+";font-weight:400;font-size:22px;line-height:1}
+details.akord[open] summary::after{content:"\2212"}
+details.akord .w{padding:0 0 20px;color:var(--szary)}
+details.akord .w p+p{margin-top:10px}
+.inci{font-size:14.5px;line-height:1.7}
+.akordy{margin-top:28px;border-top:1px solid var(--linia)}
+@media (max-width:899px){.karta{grid-template-columns:1fr}.kupno{position:static}.galeria{grid-template-columns:1fr 1fr}}
+/* pasek mobilny zakupu */
+.pasek-zak{display:none}
+@media (max-width:899px){.pasek-zak{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;border-top:1px solid var(--linia);padding:10px 16px;gap:12px;align-items:center;justify-content:space-between}.pasek-zak b{font-size:20px;color:var(--grafit)}.pasek-zak .btn{min-height:46px;flex:1;max-width:220px}body.z-paskiem{padding-bottom:68px}}
+/* opis duzy */
+.opis2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);align-items:center}
+.opis2 figure{margin:0}.opis2 figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.opis2 p{color:var(--szary);margin-top:16px;max-width:54ch}
+.opis2 .duzy{font-size:clamp(30px,3.4vw,48px);line-height:1.1;color:var(--grafit);font-weight:500;letter-spacing:-.02em}
+.ciemna .opis2 p{color:#C9CDC7}.ciemna .opis2 .duzy{color:#fff}
+@media (max-width:899px){.opis2{grid-template-columns:1fr}.opis2.odwr figure{order:-1}}
+/* tekst dlugi */
+.tekst{max-width:68ch}.tekst p{margin-top:16px;color:var(--tekst)}.tekst h2{margin-top:48px;font-size:clamp(26px,2.6vw,36px)}
+.tekst blockquote{margin:28px 0;padding-left:22px;border-left:3px solid var(--grafit);font-size:clamp(22px,2vw,28px);color:var(--grafit);line-height:1.3}
+/* rytual kroki */
+.kroki{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.krok{background:#fff;border:1px solid var(--linia)}
+.krok figure{margin:0}.krok figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.krok .w{padding:26px 28px 30px}
+.krok h3{display:flex;align-items:center;gap:12px}
+.krok ol{margin:18px 0 0;padding:0;list-style:none;counter-reset:k}
+.krok li{counter-increment:k;display:grid;grid-template-columns:36px 1fr;gap:10px;padding:12px 0;border-top:1px solid var(--linia)}
+.krok li::before{content:counter(k);font-weight:600;color:var(--grafit)}
+.krok li a{font-weight:600}
+.krok li em{display:block;font-style:normal;color:var(--szary);font-size:15px}
+@media (max-width:899px){.kroki{grid-template-columns:1fr}}
+/* dokumenty */
+.dok{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.dok>div{background:#fff;border:1px solid var(--linia);padding:24px}
+.dok h3{display:flex;gap:12px;align-items:center}
+.dok ul{list-style:none;padding:0;margin:16px 0 0}.dok li{padding:10px 0;border-top:1px solid var(--linia);font-size:15px;color:var(--szary)}
+.dok .serum .kreska{color:var(--serum)}.dok .elixir .kreska{color:var(--elixir)}.dok .creme .kreska{color:var(--logo)}
+@media (max-width:899px){.dok{grid-template-columns:1fr}}
+/* opinie strona */
+.opinie-lista{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.opinie-lista .opinia p{font-size:16px}
+@media (max-width:1100px){.opinie-lista{grid-template-columns:1fr 1fr}}
+@media (max-width:680px){.opinie-lista{grid-template-columns:1fr}}
+.filtry{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.filtry button{border:1.5px solid var(--linia);background:#fff;padding:10px 16px;font:600 15px/1 inherit;font-family:inherit;cursor:pointer;border-radius:2px;color:var(--grafit)}
+.filtry button.akt{border-color:var(--grafit);background:var(--grafit);color:#fff}
+/* kontakt */
+.kontakt{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px)}
+.kontakt .mail{font-size:clamp(24px,2.4vw,34px);color:var(--grafit);font-weight:500;word-break:break-all}
+.pole{display:flex;flex-direction:column;gap:6px;margin-bottom:16px;font-size:15px;font-weight:600;color:var(--grafit)}
+.pole input,.pole textarea,.pole select{font:400 16px/1.4 inherit;font-family:inherit;padding:13px 14px;border:1.5px solid #C9CCC6;border-radius:2px;background:#fff;color:var(--tekst)}
+.pole textarea{min-height:140px;resize:vertical}
+.uwaga{font-size:14px;color:var(--szary);margin-top:10px}
+@media (max-width:899px){.kontakt{grid-template-columns:1fr}}
+/* koszyk */
+.kosz-tab{width:100%;border-collapse:collapse}
+.kosz-tab td{padding:16px 8px;border-bottom:1px solid var(--linia);vertical-align:middle}
+.kosz-tab img{width:72px;height:72px;object-fit:contain;border:1px solid var(--linia);background:#fff}
+.kosz-sum{margin-top:24px;margin-left:auto;max-width:420px;background:var(--jasny);padding:24px}
+.kosz-sum div{display:flex;justify-content:space-between;padding:6px 0}
+.kosz-sum .raz{font-size:22px;font-weight:600;color:var(--grafit);border-top:1px solid var(--linia);margin-top:8px;padding-top:12px}
+.pusty{padding:40px 0;color:var(--szary)}
+.cookies{position:fixed;left:16px;right:16px;bottom:16px;z-index:80;max-width:560px;background:var(--grafit);color:#E6E8E4;padding:14px 16px;font-size:14px;display:flex;gap:12px;align-items:center;justify-content:space-between;border-radius:2px}
+.cookies [hidden]{display:none}.cookies button{flex:none;min-height:40px;padding:0 14px;font-size:14px}
+.cookies[hidden]{display:none}
+@media (max-width:899px){body.z-paskiem .cookies{bottom:80px}}
+.produkty.dwa{grid-template-columns:repeat(2,1fr);max-width:860px}
+@media (max-width:899px){.produkty{grid-template-columns:repeat(3,1fr)}.produkty.dwa{grid-template-columns:1fr 1fr;gap:12px}.produkty.dwa .prod .op{padding:16px}.produkty.dwa .dol{flex-direction:column;align-items:flex-start}.produkty.dwa .btn{width:100%}}
+@media (max-width:560px){.produkty.dwa{grid-template-columns:1fr}.produkty.dwa .dol{flex-direction:row;align-items:center}.produkty.dwa .btn{width:auto}}
+@media (max-width:899px){.cookies{left:10px;right:10px;bottom:10px;padding:10px 12px;font-size:13px;line-height:1.35}}
+
 .wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
 .wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
 .wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
@@ -215,40 +354,37 @@ p{margin:0}
 .wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
 @media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"CUDOVERO","url":"https://cudovero.com/","logo":"https://cudovero.com/logo.png","email":"cudovero@cudovero.com","parentOrganization":{"@type":"Organization","name":"DNL Equity Partners sp. z o.o.","address":{"@type":"PostalAddress","streetAddress":"ul. Świętojańska 87/3","postalCode":"81-389","addressLocality":"Gdynia","addressCountry":"PL"}}}</script>
 </head>
 <body>
-<div class="pasek"><span class="dl">Bezpłatna dostawa i próbki przy każdym zamówieniu</span><span class="kr">Dostawa i próbki gratis przy każdym zamówieniu</span></div>
+<div class="pasek"><span class="dl">Bezpłatna dostawa i próbki przy każdym zamówieniu · Świąteczna paczka -30%</span><span class="kr">Dostawa i próbki gratis · Paczka świąteczna -30%</span></div>
 <header class="nag">
  <div class="k">
-  <a class="logo" href="#" aria-label="Cudovero - strona główna"><img src="img/logo.webp" width="263" height="173" alt="Cudovero"></a>
-  <nav class="menu" id="menu" aria-label="Menu główne">
-   <a href="#kolekcja">Sklep</a>
-   <a href="#rytual">Rytuał</a>
-   <a href="#sklad">Skład i badania</a>
-   <a href="#opinie">Opinie</a>
-   <a href="#marka">O marce</a>
-   <a href="#kontakt">Kontakt</a>
-  </nav>
+  <a class="logo" href="index.html" aria-label="Cudovero - strona główna"><img src="img/logo.webp" width="263" height="173" alt="Cudovero"></a>
+  <nav class="menu" id="menu" aria-label="Menu główne"><a href="sklep.html">Sklep</a><a href="rytual.html">Rytuał</a><a href="dlaczego-cudovero.html">Dlaczego Cudovero</a><a href="sklad-i-badania.html">Skład i badania</a><a href="opinie.html">Opinie</a><a href="o-marce.html">O marce</a><a href="kontakt.html">Kontakt</a></nav>
   <div class="prawo">
    <span class="jezyk"><b>PL</b> · EN · DE</span>
-   <a class="koszyk" href="#kolekcja">Koszyk <span id="ile">0</span></a>
+   <a class="koszyk" href="koszyk.html">Koszyk <span id="ile">0</span></a>
    <button class="hamb" id="hamb" aria-expanded="false" aria-controls="menu">Menu</button>
   </div>
  </div>
 </header>
-
 <main>
-<section class="hero" aria-label="Kolekcja Alchemy">
- <figure class="boczne"><img src="img/serum-model-800.webp" srcset="img/serum-model-520.webp 520w, img/serum-model-800.webp 800w, img/serum-model-1025.webp 1025w" sizes="34vw" width="1025" height="1535" alt="Alchemy Sérum w dłoni, poranna pielęgnacja"></figure>
- <figure><img src="img/creme-model-800.webp" srcset="img/creme-model-520.webp 520w, img/creme-model-800.webp 800w, img/creme-model-1024.webp 1024w" sizes="(min-width:900px) 34vw, 67vh" width="1024" height="1535" alt="Słoik Alchemy Crème przy twarzy" fetchpriority="high"></figure>
- <figure class="boczne"><img src="img/elixir-model-800.webp" srcset="img/elixir-model-520.webp 520w, img/elixir-model-800.webp 800w, img/elixir-model-1025.webp 1025w" sizes="34vw" width="1025" height="1535" alt="Alchemy Élixir w dłoniach, wieczorna pielęgnacja"></figure>
- <div class="hero-tekst">
-  <div class="k">
-   <h1>Polskie kosmetyki premium do twarzy<small>Prawdziwe cudo ma otwarty skład.</small></h1>
-   <p class="hero-opis">Trzy formuły Alchemy i prosty rytuał na rano i wieczór. Przy każdej pełne INCI i opublikowane badania.</p>
+<section class="hero" aria-label="Linia Alchemy">
+ <picture>
+  <source media="(min-width:900px)" srcset="img/z/hero-1280.webp 1280w, img/z/hero-1920.webp 1920w, img/z/hero-2560.webp 2560w" sizes="68vw" width="4032" height="3024">
+  <img src="img/z/hero-m-828.webp" srcset="img/z/hero-m-540.webp 540w, img/z/hero-m-828.webp 828w, img/z/hero-m-1170.webp 1170w" sizes="100vw" width="2432" height="3024" alt="Alchemy Crème, Sérum i Élixir w świątecznej aranżacji" fetchpriority="high">
+ </picture>
+ <div class="k">
+  <div class="hero-tresc">
+   <p class="hero-marka">CUDOVERO · POLSKIE KOSMETYKI PREMIUM</p>
+   <h1>Kompletna pielęgnacja twarzy w trzech krokach.</h1>
+   <p class="hero-pod">Bogactwo składników aktywnych.</p>
+   <p class="hero-opis">Alchemy Crème, Alchemy Sérum i Alchemy Élixir łączą w jednym rytuale retinoid HPR, peptyd miedziowy GHK-Cu, stabilną formę witaminy C, koenzym Q10, karnozynę, aminokwasy, kwas poliglutaminowy, kilka form kwasu hialuronowego i ekstrakt z roślinnych komórek macierzystych wąkroty azjatyckiej.</p>
+   <p class="hero-haslo"><span class="kreska"></span>Skóra. Od nowa.</p>
    <div class="hero-cta">
-    <a class="btn btn-zakup" href="#kolekcja"><span class="kreska"></span>Wybierz swoją formułę</a>
-    <a class="btn btn-jasny" href="#rytual">Cały rytuał za 1 047 zł</a>
+    <a class="btn btn-jasny" href="sklep.html">Poznaj linię Alchemy</a>
+    <a class="btn btn-obrys-j" href="rytual.html">Cały rytuał 1 047 zł</a>
    </div>
    <p class="hero-ocena"><span class="gw">★★★★★</span> 5,0 · 18 opinii zweryfikowanych zakupów</p>
   </div>
@@ -258,81 +394,76 @@ p{margin:0}
 <section class="sek szara" id="kolekcja">
  <div class="k">
   <div class="naglowek">
-   <h2>Kolekcja Alchemy</h2>
-   <p>Każda formuła ma swoje miejsce w rytuale. Crème stosujesz rano i wieczorem, Sérum przed nim rano, Élixir wieczorem.</p>
+   <h2>Linia Alchemy</h2>
+   <p>Trzy formuły, z których każda ma swoje miejsce w rytuale. Rano lekkie Sérum, potem Crème. Wieczorem Élixir, potem Crème.</p>
   </div>
-  <div class="produkty przewijane" id="prodLista">
-   <article class="prod creme">
-    <a class="foto" href="#kolekcja"><img src="img/creme-800.webp" srcset="img/creme-480.webp 480w, img/creme-800.webp 800w, img/creme-1254.webp 1254w" sizes="(min-width:900px) 31vw, 82vw" width="1254" height="1254" loading="lazy" alt="Słoik Alchemy Crème 50 ml"></a>
+  <div class="produkty przewijane" id="prodLista"><article class="prod creme">
+    <a class="foto" href="alchemy-creme.html"><img src="img/creme-800.webp" srcset="img/creme-480.webp 480w, img/creme-800.webp 800w, img/creme-1254.webp 1254w" sizes="(min-width:900px) 31vw, 82vw" width="1254" height="1254" alt="Alchemy Crème 50 ml" loading="lazy"></a>
     <div class="op">
      <span class="por"><span class="kreska"></span>Rano i wieczorem · 50 ml</span>
-     <h3>Alchemy Crème</h3>
+     <h3><a href="alchemy-creme.html" style="text-decoration:none">Alchemy Crème</a></h3>
      <p class="kr">Krem odbudowujący na dzień i noc. Retinoid HPR, stabilna witamina C, koenzym Q10.</p>
      <span class="ocena"><span class="gw">★★★★★</span> 5,0 · 13 opinii</span>
-     <div class="dol"><span class="cena">399 zł</span><button class="btn btn-zakup dodaj" type="button">Do koszyka</button></div>
+     <div class="dol"><span class="cena">399 zł</span><button class="btn btn-zakup dodaj" data-p="creme" type="button">Do koszyka</button></div>
     </div>
-   </article>
-   <article class="prod serum">
-    <a class="foto" href="#kolekcja"><img src="img/serum-800.webp" srcset="img/serum-480.webp 480w, img/serum-800.webp 800w, img/serum-1254.webp 1254w" sizes="(min-width:900px) 31vw, 82vw" width="1254" height="1254" loading="lazy" alt="Butelka Alchemy Sérum 30 ml"></a>
+   </article><article class="prod serum">
+    <a class="foto" href="alchemy-serum.html"><img src="img/serum-800.webp" srcset="img/serum-480.webp 480w, img/serum-800.webp 800w, img/serum-1254.webp 1254w" sizes="(min-width:900px) 31vw, 82vw" width="1254" height="1254" alt="Alchemy Sérum 30 ml" loading="lazy"></a>
     <div class="op">
      <span class="por"><span class="kreska"></span>Rano · 30 ml</span>
-     <h3>Alchemy Sérum</h3>
+     <h3><a href="alchemy-serum.html" style="text-decoration:none">Alchemy Sérum</a></h3>
      <p class="kr">Serum nawilżające na dzień. Kwas hialuronowy w trzech wielkościach cząsteczek i peptyd miedziowy.</p>
      <span class="ocena"><span class="gw">★★★★★</span> 5,0 · 2 opinie</span>
-     <div class="dol"><span class="cena">349 zł</span><button class="btn btn-zakup dodaj" type="button">Do koszyka</button></div>
+     <div class="dol"><span class="cena">349 zł</span><button class="btn btn-zakup dodaj" data-p="serum" type="button">Do koszyka</button></div>
     </div>
-   </article>
-   <article class="prod elixir">
-    <a class="foto" href="#kolekcja"><img src="img/elixir-800.webp" srcset="img/elixir-480.webp 480w, img/elixir-800.webp 800w, img/elixir-1254.webp 1254w" sizes="(min-width:900px) 31vw, 82vw" width="1254" height="1254" loading="lazy" alt="Butelka Alchemy Élixir 30 ml"></a>
+   </article><article class="prod elixir">
+    <a class="foto" href="alchemy-elixir.html"><img src="img/elixir-800.webp" srcset="img/elixir-480.webp 480w, img/elixir-800.webp 800w, img/elixir-1254.webp 1254w" sizes="(min-width:900px) 31vw, 82vw" width="1254" height="1254" alt="Alchemy Élixir 30 ml" loading="lazy"></a>
     <div class="op">
      <span class="por"><span class="kreska"></span>Wieczorem · 30 ml</span>
-     <h3>Alchemy Élixir</h3>
+     <h3><a href="alchemy-elixir.html" style="text-decoration:none">Alchemy Élixir</a></h3>
      <p class="kr">Eliksir na wieczór. Stabilna witamina C, hydrolizowany kolagen i aminokwasy.</p>
      <span class="ocena"><span class="gw">★★★★★</span> 5,0 · 3 opinie</span>
-     <div class="dol"><span class="cena">299 zł</span><button class="btn btn-zakup dodaj" type="button">Do koszyka</button></div>
+     <div class="dol"><span class="cena">299 zł</span><button class="btn btn-zakup dodaj" data-p="elixir" type="button">Do koszyka</button></div>
     </div>
-   </article>
+   </article></div><div class="kropki" data-lista="prodLista"><i class="akt"></i><i></i><i></i></div>
+ </div>
+</section>
+
+<section class="sek paczka" id="paczka" aria-label="Świąteczna paczka">
+ <div class="k">
+  <figure><img src="img/z/paczka-900.webp" srcset="img/z/paczka-600.webp 600w, img/z/paczka-900.webp 900w, img/z/paczka-1200.webp 1200w" sizes="(min-width:900px) 45vw, 92vw" width="3024" height="4032" alt="Świąteczna paczka Cudovero: kosmetyki Alchemy w kartonie z kartką z życzeniami" loading="lazy"></figure>
+  <div>
+   <h2 style="color:#fff">Dla Przyjaciół Cudovero</h2>
+   <p style="margin-top:14px;font-size:19px;color:#fff">Świąteczna paczka prezentowa z rabatem i bezpłatną dostawą.</p>
+   <div class="rab"><b>-30%</b><span>rabatu na paczkę prezentową</span></div>
+   <ul>
+    <li><span class="kreska"></span>Kosmetyki Alchemy w świątecznym opakowaniu</li>
+    <li><span class="kreska"></span>Kartka „Spokojnych Świąt” i próbki w paczce</li>
+    <li><span class="kreska"></span>Bezpłatna dostawa InPost</li>
+   </ul>
+   <button class="btn btn-czerw dodaj" data-p="rytual" type="button"><span class="kreska"></span>Zamów paczkę na prezent</button>
   </div>
-  <div class="kropki" data-lista="prodLista"><i class="akt"></i><i></i><i></i></div>
  </div>
 </section>
 
 <section class="sek ciemna" id="rytual">
  <div class="k rytual">
-  <figure><img src="img/elixir-dlonie-854.webp" srcset="img/elixir-dlonie-600.webp 600w, img/elixir-dlonie-854.webp 854w" sizes="(min-width:900px) 45vw, 92vw" width="854" height="1280" loading="lazy" alt="Kropla Élixir z pipety na dłoni"></figure>
+  <figure><img src="img/z/choinka-1200.webp" srcset="img/z/choinka-600.webp 600w, img/z/choinka-900.webp 900w, img/z/choinka-1200.webp 1200w, img/z/choinka-1600.webp 1600w" sizes="(min-width:900px) 45vw, 92vw" width="3024" height="4032" alt="Crème, Sérum i Élixir na tle choinki" loading="lazy"></figure>
   <div>
-   <h2>Cały rytuał w jednym koszyku</h2>
+   <h2>Dwie pory dnia. Jeden wspólny krok.</h2>
    <div class="pory">
-    <div class="pora"><b>Rano</b><div>Sérum, potem Crème<em>Lekkie nawilżenie, po wchłonięciu krem. Na koniec ochrona przeciwsłoneczna.</em></div></div>
+    <div class="pora"><b>Rano</b><div>Sérum, potem Crème<em>Lekki krok nawilżający, po wchłonięciu krem. Na koniec ochrona przeciwsłoneczna.</em></div></div>
     <div class="pora"><b>Wieczorem</b><div>Élixir, potem Crème<em>Odżywienie na noc i krem, który domyka pielęgnację.</em></div></div>
    </div>
-   <div class="mini">
-    <img src="img/serum-480.webp" width="480" height="480" loading="lazy" alt="Sérum">
-    <img src="img/creme-480.webp" width="480" height="480" loading="lazy" alt="Crème">
-    <img src="img/elixir-480.webp" width="480" height="480" loading="lazy" alt="Élixir">
-   </div>
    <div class="razem"><span class="cena">1 047 zł</span><span>Crème + Sérum + Élixir · dostawa i próbki gratis</span></div>
-   <button class="btn btn-jasny dodaj" data-ile="3" type="button"><span class="kreska"></span>Dodaj cały rytuał do koszyka</button>
+   <div class="hero-cta" style="margin-top:0"><button class="btn btn-jasny dodaj" data-p="rytual" type="button"><span class="kreska"></span>Dodaj cały rytuał do koszyka</button><a class="btn btn-obrys-j" href="rytual.html">Zobacz rytuał</a></div>
   </div>
  </div>
 </section>
 
-<section class="sek" id="sklad">
- <div class="k sklad">
-  <div>
-   <h2>Liczy się to, co w środku</h2>
-   <p class="wst">Pokazujemy pełne INCI i dokładne nazwy składników, a obok wyniki badań. Możesz zdecydować na podstawie konkretów, nie obietnic.</p>
-   <div class="formuly">
-    <div class="formula creme"><span class="kreska pion"></span><h3>Crème</h3><div><p>Retinoid HPR, witamina C Tetra, koenzym Q10, kwas poliglutaminowy i egzosomy roślinne z kultury komórek wąkrotki azjatyckiej.</p><a href="#sklad">Pełne INCI</a></div></div>
-    <div class="formula serum"><span class="kreska pion"></span><h3>Sérum</h3><div><p>Kwas hialuronowy 3× (HMW, LMW, ULMW), peptyd miedziowy i kwas poliglutaminowy.</p><a href="#sklad">Pełne INCI</a></div></div>
-    <div class="formula elixir"><span class="kreska pion"></span><h3>Élixir</h3><div><p>Stabilna witamina C (3-O-Ethyl Ascorbic Acid), hydrolizowany kolagen, arginina, prolina, seryna i ekstrakt z Bidens pilosa.</p><a href="#sklad">Pełne INCI</a></div></div>
-   </div>
-   <div class="badania">
-    <div class="badanie"><b>Badania dermatologiczne i mikrobiologiczne</b><p>Sprawozdania dla każdej z trzech formuł, do pobrania w PDF.</p><a href="#sklad">Zobacz badania</a></div>
-    <div class="badanie"><b>28 dni stosowania Crème</b><p>W ankiecie po badaniu aplikacyjnym uczestnicy zgłaszali gładszą skórę i większy komfort.</p><a href="#sklad">Raport J.S. Hamilton</a></div>
-   </div>
-  </div>
-  <figure><img src="img/creme-twarz-1068.webp" srcset="img/creme-twarz-600.webp 600w, img/creme-twarz-1068.webp 1068w" sizes="(min-width:900px) 36vw, 92vw" width="1068" height="1600" loading="lazy" alt="Alchemy Crème na skórze twarzy"><figcaption>Alchemy Crème na skórze, bez retuszu faktury.</figcaption></figure>
+<section class="sek" id="dlaczego">
+ <div class="k">
+  <div class="naglowek"><h2>Dlaczego Cudovero</h2><p>Sześć powodów, które stoją za każdą formułą. Każdy prowadzi do konkretu: składu, badań albo rytuału.</p></div>
+  <div class="filary"><div class="filar"><span class="nr"><span class="kreska pion"></span>Filar 01</span><h3>Wieloskładnikowy koktajl substancji aktywnych</h3><p>Receptury nie opierają się na jednym składniku przewodnim. Łączą m.in. retinoid HPR, tripeptyd miedziowy GHK-Cu, stabilną witaminę C, kwas poliglutaminowy, kilka form kwasu hialuronowego, karnozynę, koenzym Q10 i aminokwasy.</p><a href="sklad-i-badania.html">Otwórz pełny skład</a></div><div class="filar"><span class="nr"><span class="kreska pion"></span>Filar 02</span><h3>Zaawansowane działanie przy dobrej tolerancji</h3><p>Składniki o wysokiej aktywności pielęgnacyjnej dobraliśmy tak, aby ograniczać ryzyko nadmiernego podrażnienia. Celem nie jest agresywna stymulacja, tylko długofalowe wspieranie skóry przy komforcie stosowania.</p><a href="sklad-i-badania.html#badania">Przeczytaj badanie</a></div><div class="filar"><span class="nr"><span class="kreska pion"></span>Filar 03</span><h3>Skinimalizm: mniej produktów, pełniejsza formuła</h3><p>Zamiast wielu preparatów z pojedynczym składnikiem: dwa kroki Alchemy po oczyszczeniu. Rano Sérum i Crème, wieczorem Élixir i Crème.</p><a href="rytual.html">Zobacz rytuał</a></div><div class="filar"><span class="nr"><span class="kreska pion"></span>Filar 04</span><h3>Transparentność składu</h3><p>Pełne INCI przy każdym produkcie i dokładne nazwy składników, bez „tajemniczych kompleksów”. Możesz sprawdzić, co jest w formule i jaką pełni rolę.</p><a href="sklad-i-badania.html">Otwórz pełny skład</a></div><div class="filar"><span class="nr"><span class="kreska pion"></span>Filar 05</span><h3>Skład, pojemność i miejsce w rytuale</h3><p>Crème 50 ml, Sérum 30 ml, Élixir 30 ml. Pojemność, receptura i rola w pielęgnacji: tak możesz ocenić swój wybór jeszcze przed zakupem.</p><a href="sklep.html">Sprawdź Crème</a></div><div class="filar"><span class="nr"><span class="kreska pion"></span>Filar 06</span><h3>Autentyczna historia powstania</h3><p>Marka wyrosła z wieloletnich poszukiwań Twórczyni, Teresy Kuskowskiej, i współpracy z kosmetologiem z Belgii przy pierwszych recepturach.</p><a href="o-marce.html">Poznaj historię</a></div></div>
  </div>
 </section>
 
@@ -340,51 +471,44 @@ p{margin:0}
  <div class="k">
   <div class="naglowek">
    <div><h2>Co mówią klientki</h2></div>
-   <div class="srednia"><strong>5,0</strong><span><span class="gw">★★★★★</span><br>18 opinii po zakupie</span></div>
+   <div class="srednia"><strong>5,0</strong><span><span class="gw">★★★★★</span><br><a href="opinie.html">18 opinii po zakupie</a></span></div>
   </div>
-  <div class="opinie przewijane" id="opLista">
-   <figure class="opinia"><span class="gw">★★★★★</span><p>„Wszystkie trzy kosmetyki Cudovero są cudowne, gorąco polecam, zwłaszcza osobom, które borykają się z różnymi problemami skórnymi.”</p><footer><b>Daria S</b>Crème · 30 września 2026</footer></figure>
-   <figure class="opinia"><span class="gw">★★★★★</span><p>„Mam tłustą cerę i żaden kosmetyk wcześniej nie dawał mi takiego uczucia prawdziwego, głębokiego nawilżenia – bez obciążenia.”</p><footer><b>Agata</b>Sérum · 15 sierpnia 2026</footer></figure>
-   <figure class="opinia"><span class="gw">★★★★★</span><p>„Najbardziej zaskoczyło mnie to, jak szybko zauważyłam różnicę w wyglądzie skóry. Rano jest zdecydowanie bardziej miękka, gładka i taka wypoczęta.”</p><footer><b>Anna 34l.</b>Élixir · 2 sierpnia 2026</footer></figure>
-   <figure class="opinia"><span class="gw">★★★★★</span><p>„Mam suchą, naczynkową i tym samym wrażliwą cerę. (...) Skóra była intensywnie nawilżona przez cały czas stosowania, stała się wyraźnie gładsza.”</p><footer><b>Iza lat 44 Gdynia</b>Crème · 25 września 2026</footer></figure>
-  </div>
+  <div class="opinie przewijane" id="opLista"><figure class="opinia" data-p="creme"><span class="gw" aria-label="5 na 5">★★★★★</span><p>„Wszystkie trzy kosmetyki Cudovero są cudowne, gorąco polecam, zwłaszcza osobom, które borykają się z różnymi problemami skórnymi.”</p><footer><b>Daria S</b>Crème · 30 września 2026 · zweryfikowany zakup</footer></figure><figure class="opinia" data-p="serum"><span class="gw" aria-label="5 na 5">★★★★★</span><p>„Mam tłustą cerę i żaden kosmetyk wcześniej nie dawał mi takiego uczucia prawdziwego, głębokiego nawilżenia, bez obciążenia.”</p><footer><b>Agata</b>Sérum · 15 sierpnia 2026 · zweryfikowany zakup</footer></figure><figure class="opinia" data-p="elixir"><span class="gw" aria-label="5 na 5">★★★★★</span><p>„Najbardziej zaskoczyło mnie to, jak szybko zauważyłam różnicę w wyglądzie skóry. Rano jest zdecydowanie bardziej miękka, gładka i taka wypoczęta.”</p><footer><b>Anna 34l.</b>Élixir · 2 sierpnia 2026 · zweryfikowany zakup</footer></figure><figure class="opinia" data-p="creme"><span class="gw" aria-label="5 na 5">★★★★★</span><p>„Mam suchą, naczynkową i tym samym wrażliwą cerę. (...) Skóra była intensywnie nawilżona przez cały czas stosowania, stała się wyraźnie gładsza, bardziej napięta i promienna.”</p><footer><b>Iza lat 44 Gdynia</b>Crème · 25 września 2026 · zweryfikowany zakup</footer></figure></div>
   <div class="kropki" data-lista="opLista"><i class="akt"></i><i></i><i></i><i></i></div>
  </div>
 </section>
 
 <section class="sek" id="marka">
  <div class="k marka">
-  <figure><img src="img/teresa-1100.webp" srcset="img/teresa-700.webp 700w, img/teresa-1100.webp 1100w, img/teresa-1400.webp 1400w" sizes="(min-width:900px) 45vw, 92vw" width="1400" height="1206" loading="lazy" alt="Teresa Kuskowska, założycielka Cudovero, z kosmetykami Alchemy"></figure>
+  <figure><img src="img/teresa-1100.webp" srcset="img/teresa-700.webp 700w, img/teresa-1100.webp 1100w, img/teresa-1400.webp 1400w" sizes="(min-width:900px) 45vw, 92vw" width="1400" height="1206" alt="Teresa Kuskowska, Twórczyni Cudovero, z kosmetykami Alchemy" loading="lazy"></figure>
   <div>
    <blockquote>„Zaczęłam od tworzenia kosmetyków dla siebie.”</blockquote>
-   <p>Cudovero powstało z osobistej potrzeby. Gdy skóra Teresy wymagała długiego leczenia, zamiast z nią walczyć, postanowiła o nią zadbać. Pierwsze receptury powstały we współpracy z kosmetologami z Belgii.</p>
-   <p>Dziś to trzy formuły: Sérum, Élixir i Crème, każda z własną recepturą i miejscem w codziennym rytuale.</p>
-   <div class="podpis"><span class="kreska"></span>Teresa Kuskowska, założycielka Cudovero</div>
-   <a class="btn btn-obrys" href="#marka">Przeczytaj całą historię</a>
+   <p>Teresa Kuskowska, Twórczyni Cudovero, zaczęła od własnej skóry. Chciała połączyć w jednej formule różne grupy składników aktywnych, a jednocześnie zadbać o komfort i dobrą tolerancję przy codziennym stosowaniu.</p>
+   <p>Tak powstało Alchemy: trzy formuły, z których każda ma swoje miejsce w rytuale.</p>
+   <div class="podpis"><span class="kreska"></span>Teresa Kuskowska, Twórczyni Cudovero</div>
+   <a class="btn btn-obrys" href="o-marce.html">Przeczytaj całą historię</a>
   </div>
  </div>
 </section>
-
-<section class="k" aria-label="Zakupy w Cudovero" style="padding-bottom:clamp(56px,7vw,96px)">
+<section class="k" aria-label="Zakupy w Cudovero" style="padding:clamp(56px,7vw,96px) var(--m)">
  <div class="zakupy">
   <div><span class="kreska"></span><b>Bezpłatna dostawa</b>Przy każdym zamówieniu.</div>
   <div><span class="kreska"></span><b>Próbki gratis</b>Dokładamy do każdej paczki.</div>
   <div><span class="kreska"></span><b>InPost</b>Kurier lub Paczkomat.</div>
   <div><span class="kreska"></span><b>BLIK i karta</b>Płatność przez Przelewy24.</div>
-  <div><span class="kreska"></span><b>14 dni na zwrot</b>Dla nieotwartych produktów.</div>
+  <div><span class="kreska"></span><b>14 dni na odstąpienie</b>Szczegóły w regulaminie.</div>
  </div>
 </section>
 </main>
-
-<footer class="stopka" id="kontakt">
+<footer class="stopka" id="stopka">
  <div class="k">
   <div class="gora">
    <div>
     <img src="img/logo-biale.webp" width="263" height="173" alt="Cudovero" loading="lazy">
-    <p>Polskie kosmetyki premium do twarzy.<br>kontakt@cudovero.com</p>
+    <p>Polskie kosmetyki premium do twarzy.<br>Skóra. Od nowa.<br><a href="kontakt.html">cudovero@cudovero.com</a></p>
    </div>
-   <div><p class="h4">Sklep</p><ul><li><a href="#kolekcja">Alchemy Crème</a></li><li><a href="#kolekcja">Alchemy Sérum</a></li><li><a href="#kolekcja">Alchemy Élixir</a></li><li><a href="#rytual">Cały rytuał</a></li></ul></div>
-   <div><p class="h4">Cudovero</p><ul><li><a href="#marka">O marce</a></li><li><a href="#sklad">Składniki</a></li><li><a href="#sklad">Badania</a></li><li><a href="#opinie">Opinie</a></li></ul></div>
+   <div><p class="h4">Sklep</p><ul><li><a href="alchemy-creme.html">Alchemy Crème</a></li><li><a href="alchemy-serum.html">Alchemy Sérum</a></li><li><a href="alchemy-elixir.html">Alchemy Élixir</a></li><li><a href="rytual.html">Cały rytuał</a></li><li><a href="sklep.html#paczka">Paczka świąteczna</a></li></ul></div>
+   <div><p class="h4">Cudovero</p><ul><li><a href="o-marce.html">O marce</a></li><li><a href="dlaczego-cudovero.html">Dlaczego Cudovero</a></li><li><a href="sklad-i-badania.html">Skład i badania</a></li><li><a href="opinie.html">Opinie</a></li><li><a href="kontakt.html">Kontakt</a></li></ul></div>
    <div><p class="h4">Firma</p><p>DNL Equity Partners sp.&nbsp;z&nbsp;o.o.<br>ul. Świętojańska 87/3<br>81-389 Gdynia<br>NIP 5862384113</p></div>
   </div>
   <div class="dol">
@@ -394,19 +518,13 @@ p{margin:0}
  </div>
 </footer>
 
+<div class="cookies" id="cookies" role="dialog" aria-label="Pliki cookies"><span>Używamy plików cookies niezbędnych do działania sklepu. Pozostałe tylko za Twoją zgodą.</span><button class="btn btn-jasny" id="ckOk" type="button">Akceptuję</button></div>
 <script>
 (function(){
- var b=document.getElementById('hamb'),m=document.getElementById('menu');
- b.addEventListener('click',function(){var o=document.body.classList.toggle('otwarte');b.setAttribute('aria-expanded',o);b.textContent=o?'Zamknij':'Menu'});
- m.addEventListener('click',function(e){if(e.target.tagName==='A'){document.body.classList.remove('otwarte');b.setAttribute('aria-expanded','false');b.textContent='Menu'}});
- var ile=document.getElementById('ile'),n=0;
- document.querySelectorAll('.dodaj').forEach(function(x){x.addEventListener('click',function(){n+=+(x.dataset.ile||1);ile.textContent=n;var t=x.innerHTML;x.textContent='Dodano';setTimeout(function(){x.innerHTML=t},1400)})});
- document.querySelectorAll('.kropki').forEach(function(k){var l=document.getElementById(k.dataset.lista),d=k.querySelectorAll('i');
-  l.addEventListener('scroll',function(){var c=l.children,best=0,bd=1e9;for(var i=0;i<c.length;i++){var dd=Math.abs(c[i].getBoundingClientRect().left-l.getBoundingClientRect().left);if(dd<bd){bd=dd;best=i}}d.forEach(function(x,i){x.classList.toggle('akt',i===best)})},{passive:true});
-  var down=false,sx=0,sl=0;l.addEventListener('mousedown',function(e){down=true;sx=e.pageX;sl=l.scrollLeft;l.style.scrollSnapType='none'});
-  window.addEventListener('mouseup',function(){if(down){down=false;l.style.scrollSnapType=''}});l.addEventListener('mousemove',function(e){if(down){e.preventDefault();l.scrollLeft=sl-(e.pageX-sx)}});
- });
+ var c=document.getElementById('cookies');try{if(localStorage.getItem('cv_ck'))c.hidden=true}catch(e){}
+ document.getElementById('ckOk').addEventListener('click',function(){c.hidden=true;try{localStorage.setItem('cv_ck','1')}catch(e){}});
 })();
 </script>
+<script src="sklep.js" defer></script>
 </body>
 </html>

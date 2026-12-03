@@ -2,3 +2,5 @@ _zrzuty/
 build.py
 zrzuty.py
 index.src.html
+gen.py
+base.css
