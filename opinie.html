@@ -181,40 +181,42 @@ p{margin:0}
 @media (max-width:980px){.menu a.akt{border-bottom:1px solid var(--linia);color:var(--oliwka)}}
 .btn-czerw{background:#fff;color:var(--czerwien)}.btn-czerw:hover{background:#F6E9EB}
 .btn-obrys-j{border-color:rgba(255,255,255,.8);color:#fff;background:transparent}.btn-obrys-j:hover{background:#fff;color:var(--czerwien)}
-/* hero glowna */
-.hero{position:relative;background:var(--czerwien);color:#fff;overflow:hidden}
+/* hero glowna: zdjecie IMG_6815 w natywnej rozdzielczosci, produkty w calosci, tekst na jednolitym tle */
+.hero{position:relative;color:#fff;overflow:hidden;background:linear-gradient(180deg,#600012 0%,#6E0011 40%,#6A000E 70%,#5A000F 100%)}
 .hero picture,.hero picture img{display:block}
 @media (min-width:900px){
- .hero{height:calc(100svh - 104px);min-height:620px;max-height:1040px;display:flex;align-items:center;background:#640A17}
- .hero picture{position:absolute;top:0;bottom:0;right:0;width:52%}
- .hero picture img{width:100%;height:100%;object-fit:cover;object-position:30% 70%}
- .hero picture::before{content:"";position:absolute;inset:0 auto 0 0;width:34%;z-index:1;background:linear-gradient(90deg,#640A17 0%,rgba(100,10,23,.6) 35%,rgba(100,10,23,0))}
+ .hero{--hh:clamp(620px,calc(100svh - 104px),1040px);--fw:clamp(50vw,calc(var(--hh)*1.08),60vw);height:var(--hh);display:flex;align-items:center}
+ .hero picture{position:absolute;top:0;bottom:0;right:0;width:var(--fw)}
+ .hero picture img{width:100%;height:100%;object-fit:cover;object-position:49% 100%}
+ .hero picture::before{content:"";position:absolute;inset:0 auto 0 0;width:13%;z-index:1;background:linear-gradient(180deg,#600012 0%,#6E0011 40%,#6A000E 70%,#5A000F 100%);-webkit-mask-image:linear-gradient(90deg,#000,rgba(0,0,0,.55) 45%,transparent);mask-image:linear-gradient(90deg,#000,rgba(0,0,0,.55) 45%,transparent)}
  .hero .k{position:relative;z-index:2;width:100%;max-width:none;margin:0;padding-left:max(var(--m),calc((100vw - 1440px)/2 + var(--m)))}
- .hero-tresc{max-width:min(600px,calc(48vw - max(var(--m),calc((100vw - 1440px)/2 + var(--m))) - 40px))}
+ .hero-tresc{max-width:min(580px,calc(100vw - var(--fw) - max(var(--m),calc((100vw - 1440px)/2 + var(--m))) - 48px))}
 }
-.hero-marka{font-size:14px;letter-spacing:.12em;color:#F3DADD;margin-bottom:18px}
-.hero h1{color:#fff;font-size:clamp(34px,3.9vw,62px);font-weight:500;line-height:1.06}
-.hero-pod{font-size:clamp(19px,1.6vw,24px);margin-top:14px;color:#FBEFF1}
-.hero-opis{font-size:16.5px;line-height:1.6;color:#F6E4E7;margin-top:18px;max-width:54ch}
-.hero-haslo{font-size:clamp(22px,2vw,30px);font-weight:500;margin-top:22px;color:#fff;display:flex;align-items:center;gap:14px}
+.hero-marka{font-size:13.5px;letter-spacing:.14em;color:#F3DADD;margin-bottom:20px}
+.hero h1{color:#fff;font-size:clamp(34px,2.9vw,54px);font-weight:500;line-height:1.07;letter-spacing:-.01em;text-wrap:balance}
+.hero-pod{font-size:clamp(19px,1.5vw,23px);margin-top:16px;color:#FBEFF1}
+.hero-opis{font-size:16px;line-height:1.65;color:#F6E4E7;margin-top:18px;max-width:54ch}
+.hero-haslo{font-size:clamp(22px,1.9vw,28px);font-weight:500;margin-top:24px;color:#fff;display:flex;align-items:center;gap:14px}
 .hero-haslo .kreska{width:40px;height:2px}
-.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.hero-ocena{margin-top:18px;font-size:15px;color:#F3DADD}.hero-ocena .gw{color:#fff}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero-ocena{margin-top:20px;font-size:15px;color:#F3DADD}.hero-ocena .gw{color:#fff;letter-spacing:.08em}
 @media (max-width:899px){
+ .hero{background:linear-gradient(180deg,#5C0614 0%,#5A0613 60%,#4E0511 100%)}
  .hero picture{position:relative}
- .hero picture img{width:100%;height:min(118vw,52svh)}@media (max-width:899px) and (max-height:700px){.hero picture img{height:42svh};object-fit:cover;object-position:50% 88%}
- .hero picture::after{content:"";position:absolute;left:0;right:0;bottom:0;height:45%;background:linear-gradient(180deg,rgba(94,10,22,0),var(--czerwien))}
- .hero .k{position:relative;z-index:2;margin-top:-64px;padding-bottom:28px}
- .hero-marka{font-size:12.5px;margin-bottom:10px}
- .hero h1{font-size:clamp(27px,7.6vw,34px)}
- .hero-pod{font-size:17px;margin-top:8px}
- .hero-haslo{font-size:20px;margin-top:12px}
- .hero-cta{margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+ .hero picture img{width:100%;height:min(82.6vw,max(36svh,220px));object-fit:cover;object-position:50% 100%}
+ .hero picture::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:16%;background:linear-gradient(180deg,rgba(92,6,20,0),rgba(92,6,20,.75) 55%,#5C0614)}
+ .hero .k{position:relative;z-index:2;padding-top:18px;padding-bottom:32px}
+ .hero-marka{font-size:12px;margin-bottom:10px}
+ .hero h1{font-size:clamp(28px,7.9vw,36px)}
+ .hero-pod{font-size:17px;margin-top:10px}
+ .hero-haslo{font-size:20px;margin-top:14px}
+ .hero-cta{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
  .hero-cta .btn{padding:0 10px;font-size:15px;min-height:50px;text-align:center;line-height:1.2}
  .hero-opis{order:9;margin-top:22px;font-size:15.5px}
  .hero-tresc{display:flex;flex-direction:column}
- .hero-ocena{font-size:14px;margin-top:12px}
+ .hero-ocena{font-size:14px;margin-top:14px}
 }
+@media (min-width:600px) and (max-width:899px){.hero picture img{height:min(82.6vw,52svh)}.hero .k{padding-top:26px}.hero-cta{max-width:520px}}
 /* naglowek podstrony */
 .podnag{background:var(--jasny);padding:clamp(28px,4vw,56px) 0 clamp(28px,4vw,52px);border-bottom:1px solid var(--linia)}
 .okruchy{font-size:14px;color:var(--szary);margin-bottom:14px}.okruchy a{text-decoration:none}.okruchy a:hover{text-decoration:underline}
@@ -293,7 +295,7 @@ details.akord .w p+p{margin-top:10px}
 /* rytual kroki */
 .kroki{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .krok{background:#fff;border:1px solid var(--linia)}
-.krok figure{margin:0}.krok figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.krok figure{margin:0}.krok figure img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 76%}
 .krok .w{padding:26px 28px 30px}
 .krok h3{display:flex;align-items:center;gap:12px}
 .krok ol{margin:18px 0 0;padding:0;list-style:none;counter-reset:k}
@@ -369,7 +371,7 @@ details.akord .w p+p{margin-top:10px}
  </div>
 </header>
 <main>
-<section class="podnag"><div class="k"><nav class="okruchy" aria-label="Okruszki"><a href="index.html">Cudovero</a> / Opinie</nav><h1>Opinie o kosmetykach Cudovero</h1><p class="lead">Średnia 5,0 z 18 opinii zweryfikowanych zakupów. Opinię potwierdzamy numerem zamówienia i adresem e-mail z zamówienia.</p></div></section>
+<section class="podnag"><div class="k"><nav class="okruchy" aria-label="Okruszki"><a href="index.html">Cudovero</a> / Opinie</nav><h1>Opinie o kosmetykach Cudovero</h1><p class="lead">Średnia 5,0 z 18 opinii zweryfikowanych zakupów. Wszystkie pochodzą ze sklepu cudovero.com i są tam oznaczone jako zweryfikowany zakup.</p></div></section>
 <section class="sek" style="padding-top:clamp(36px,5vw,64px)"><div class="k">
  <div class="filtry" role="group" aria-label="Filtruj opinie"><button class="akt" data-f="" type="button">Wszystkie (18)</button><button data-f="creme" type="button">Crème (13)</button><button data-f="serum" type="button">Sérum (2)</button><button data-f="elixir" type="button">Élixir (3)</button></div>
  <div class="opinie-lista" id="opWszystkie"><figure class="opinia" data-p="creme"><span class="gw" aria-label="5 na 5">★★★★★</span><p>„Sześćdziesiątka, niestety niekorzystnie odbiła się na mojej cerze. Sucha skóra, przebarwienia, bruzdy stały się moim problemem (...) Pielęgnacja obejmująca serum i krem na dzień oraz elixir i krem na noc sprawiły, że problemy z cerą stawały się coraz mniej uciążliwe.”</p><footer><b>Julia Świerczyńska</b>Crème · 23 października 2026 · zweryfikowany zakup</footer></figure><figure class="opinia" data-p="creme"><span class="gw" aria-label="5 na 5">★★★★★</span><p>„Jestem zachwycona pielęgnacją, skóra jest nawilżona, zmniejszyły się naczynka, okolica oka nie potrzebuje kremu pod oczy innego niż ten krem, który jest w pielęgnacji.”</p><footer><b>Wiesława</b>Crème · 15 października 2026 · zweryfikowany zakup</footer></figure><figure class="opinia" data-p="creme"><span class="gw" aria-label="5 na 5">★★★★★</span><p>„Wszystkie trzy kosmetyki Cudovero są cudowne, gorąco polecam, zwłaszcza osobom, które borykają się z różnymi problemami skórnymi.”</p><footer><b>Daria S</b>Crème · 30 września 2026 · zweryfikowany zakup</footer></figure><figure class="opinia" data-p="creme"><span class="gw" aria-label="5 na 5">★★★★★</span><p>„Mam suchą, naczynkową i tym samym wrażliwą cerę. (...) Skóra była intensywnie nawilżona przez cały czas stosowania, stała się wyraźnie gładsza, bardziej napięta i promienna.”</p><footer><b>Iza lat 44 Gdynia</b>Crème · 25 września 2026 · zweryfikowany zakup</footer></figure><figure class="opinia" data-p="creme"><span class="gw" aria-label="5 na 5">★★★★★</span><p>„Krem ma lekką, ale odżywczą konsystencję, pięknie rozświetla twarz (...) Serum na dzień dodatkowo dodaje blasku i energii skórze, a elixir na noc działa regenerująco.”</p><footer><b>Alicja Markowska</b>Crème · 10 września 2026 · zweryfikowany zakup</footer></figure><figure class="opinia" data-p="creme"><span class="gw" aria-label="5 na 5">★★★★★</span><p>„Już po kilku dniach skóra stała się wyraźnie bardziej miękka, nawilżona i ukojona. (...) Najbardziej podoba mi się to, że wiem, co nakładam, i mam 100% zaufanie do tych składników.”</p><footer><b>Ania z Warszawy</b>Crème · 16 sierpnia 2026 · zweryfikowany zakup</footer></figure><figure class="opinia" data-p="creme"><span class="gw" aria-label="5 na 5">★★★★★</span><p>„Mam skórę wrażliwą i podatną na reakcje alergiczne, dlatego bardzo ostrożnie dobieram kosmetyki. (...) Moja cera wyraźnie się poprawiła. Jest bardziej odżywiona, napięta i wygładzona.”</p><footer><b>Małgorzata</b>Crème · 13 sierpnia 2026 · zweryfikowany zakup</footer></figure><figure class="opinia" data-p="creme"><span class="gw" aria-label="5 na 5">★★★★★</span><p>„Kosmetyki Cudovero dają bardzo dobre odczucia na twarzy. Stosuję je od prawie roku. Bez żadnych podrażnień.”</p><footer><b>Bożena Wiśniewska</b>Crème · 28 lipca 2026 · zweryfikowany zakup</footer></figure><figure class="opinia" data-p="creme"><span class="gw" aria-label="5 na 5">★★★★★</span><p>„To nie jest zwykła pielęgnacja, to rytuał, którego nie potrafię (i nie chcę!) sobie odmówić. Teraz mam swoje „CUDO-rytuały” rano i wieczorem.”</p><footer><b>Oliwia</b>Crème · 22 lipca 2026 · zweryfikowany zakup</footer></figure><figure class="opinia" data-p="creme"><span class="gw" aria-label="5 na 5">★★★★★</span><p>„Krem ma przyjemną, lekką konsystencję, która dobrze się wchłania i nie pozostawia tłustej warstwy. Nadaje się zarówno na dzień, jak i na noc.”</p><footer><b>Julia 22</b>Crème · 28 czerwca 2026 · zweryfikowany zakup</footer></figure><figure class="opinia" data-p="creme"><span class="gw" aria-label="5 na 5">★★★★★</span><p>„Skóra nie była podrażniona, była za to dobrze nawilżona, ujędrniona, a pory nie były aż tak widoczne. Kosmetyki są bezzapachowe, co bardzo cenię.”</p><footer><b>Renata, Jelenia Góra l.54</b>Crème · 1 czerwca 2026 · zweryfikowany zakup</footer></figure><figure class="opinia" data-p="creme"><span class="gw" aria-label="5 na 5">★★★★★</span><p>„Moja skóra jest wymagająca i długo szukałam produktów, które będą jednocześnie delikatne i skuteczne. Krem dosłownie robi cuda: skóra jest miękka, promienna i wygląda zdrowo przez cały dzień.”</p><footer><b>Beata W.</b>Crème · 29 maja 2026 · zweryfikowany zakup</footer></figure><figure class="opinia" data-p="creme"><span class="gw" aria-label="5 na 5">★★★★★</span><p>„Pewnego dnia dostałam krem CUDOVERO w prezencie… i wszystko się zmieniło. Krem wchłania się błyskawicznie, nie zostawia tłustej warstwy i jest bez zapachu.”</p><footer><b>Honorata Koszalin</b>Crème · 15 maja 2026 · zweryfikowany zakup</footer></figure><figure class="opinia" data-p="serum"><span class="gw" aria-label="5 na 5">★★★★★</span><p>„Mam tłustą cerę i żaden kosmetyk wcześniej nie dawał mi takiego uczucia prawdziwego, głębokiego nawilżenia, bez obciążenia.”</p><footer><b>Agata</b>Sérum · 15 sierpnia 2026 · zweryfikowany zakup</footer></figure><figure class="opinia" data-p="serum"><span class="gw" aria-label="5 na 5">★★★★★</span><p>„Po użyciu serum w połączeniu z kremem skóra zyskuje świeżość i aksamitność, a nawilżenie utrzymuje się przez cały dzień.”</p><footer><b>Aneta Warszawa</b>Sérum · 8 czerwca 2026 · zweryfikowany zakup</footer></figure><figure class="opinia" data-p="elixir"><span class="gw" aria-label="5 na 5">★★★★★</span><p>„Zaczęłam stosować go wieczorem, zgodnie z zaleceniami, i po kilku tygodniach naprawdę zauważyłam różnicę. (...) Po prostu nakładam, krem i gotowe.”</p><footer><b>Katarzyna Siatkowska</b>Élixir · 21 września 2026 · zweryfikowany zakup</footer></figure><figure class="opinia" data-p="elixir"><span class="gw" aria-label="5 na 5">★★★★★</span><p>„Najbardziej zaskoczyło mnie to, jak szybko zauważyłam różnicę w wyglądzie skóry. Rano jest zdecydowanie bardziej miękka, gładka i taka wypoczęta.”</p><footer><b>Anna 34l.</b>Élixir · 2 sierpnia 2026 · zweryfikowany zakup</footer></figure><figure class="opinia" data-p="elixir"><span class="gw" aria-label="5 na 5">★★★★★</span><p>„W połączeniu z serum i elixirem doskonale odżywia i nawilża nawet najbardziej wymagającą skórę. Wszystko to w jednym produkcie na całą twarz, oczy i szyję!”</p><footer><b>Ela K</b>Élixir · 20 czerwca 2026 · zweryfikowany zakup</footer></figure></div>
@@ -401,6 +403,6 @@ details.akord .w p+p{margin-top:10px}
  document.getElementById('ckOk').addEventListener('click',function(){c.hidden=true;try{localStorage.setItem('cv_ck','1')}catch(e){}});
 })();
 </script>
-<script src="sklep.js" defer></script>
+<script src="sklep.js?v=0312h" defer></script>
 </body>
 </html>
