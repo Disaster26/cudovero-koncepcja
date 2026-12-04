@@ -247,7 +247,7 @@ p{margin:0}
 .paczka li .kreska{width:18px;height:2px;color:#fff}
 @media (max-width:899px){.paczka .k{grid-template-columns:1fr}.paczka .btn{width:100%}}
 /* filary */
-.filary{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--linia);border-left:1px solid var(--linia)}
+.filary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--linia);border-left:1px solid var(--linia)}
 .filar{padding:30px 28px 32px;border-right:1px solid var(--linia);border-bottom:1px solid var(--linia);display:flex;flex-direction:column;gap:12px;background:#fff}
 .filar .nr{font-size:15px;font-weight:600;color:var(--szary);display:flex;align-items:center;gap:12px}
 .filar .nr .kreska.pion{height:18px;color:var(--oliwka)}
@@ -255,8 +255,10 @@ p{margin:0}
 .filar a{margin-top:auto;font-weight:600;font-size:15px;color:var(--grafit)}
 /* jednakowe kafelki filarow na komputerze, telefon bez zmian */
 @media (min-width:621px){.filary{grid-auto-rows:1fr}}
-@media (max-width:980px){.filary{grid-template-columns:1fr 1fr}}
-@media (max-width:620px){.filary{grid-template-columns:1fr}}
+.filar{min-width:0}.filar h2,.filar h3{overflow-wrap:break-word;hyphens:auto}
+@media (min-width:621px){.filar h2,.filar h3{font-size:clamp(22px,1.9vw,28px);line-height:1.15}}
+@media (max-width:1100px){.filary{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.filary{grid-template-columns:minmax(0,1fr)}}
 /* karta produktu */
 .karta{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,80px);align-items:start;padding:clamp(24px,4vw,56px) 0 clamp(56px,7vw,96px)}
 .galeria{display:grid;grid-template-columns:1fr 1fr;gap:12px}
