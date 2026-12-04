@@ -237,6 +237,7 @@ p{margin:0}
 .paczka .k{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);align-items:center}
 .paczka h2{color:#fff}
 .paczka figure{margin:0}.paczka figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.paczka figure.poz img{aspect-ratio:4/3}
 .paczka .rab{display:flex;align-items:baseline;gap:16px;margin:26px 0 8px;flex-wrap:wrap}
 .paczka .rab b{font-size:clamp(48px,6vw,84px);font-weight:500;color:#fff;line-height:1;letter-spacing:-.03em}
 .paczka ul{list-style:none;padding:0;margin:22px 0 30px;border-top:1px solid rgba(255,255,255,.22)}
@@ -250,6 +251,8 @@ p{margin:0}
 .filar .nr .kreska.pion{height:18px;color:var(--oliwka)}
 .filar p{color:var(--szary);font-size:16px}
 .filar a{margin-top:auto;font-weight:600;font-size:15px;color:var(--grafit)}
+/* jednakowe kafelki filarow na komputerze, telefon bez zmian */
+@media (min-width:621px){.filary{grid-auto-rows:1fr}}
 @media (max-width:980px){.filary{grid-template-columns:1fr 1fr}}
 @media (max-width:620px){.filary{grid-template-columns:1fr}}
 /* karta produktu */

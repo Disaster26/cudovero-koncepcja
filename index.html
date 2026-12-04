@@ -238,6 +238,7 @@ p{margin:0}
 .paczka .k{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);align-items:center}
 .paczka h2{color:#fff}
 .paczka figure{margin:0}.paczka figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.paczka figure.poz img{aspect-ratio:4/3}
 .paczka .rab{display:flex;align-items:baseline;gap:16px;margin:26px 0 8px;flex-wrap:wrap}
 .paczka .rab b{font-size:clamp(48px,6vw,84px);font-weight:500;color:#fff;line-height:1;letter-spacing:-.03em}
 .paczka ul{list-style:none;padding:0;margin:22px 0 30px;border-top:1px solid rgba(255,255,255,.22)}
@@ -251,6 +252,8 @@ p{margin:0}
 .filar .nr .kreska.pion{height:18px;color:var(--oliwka)}
 .filar p{color:var(--szary);font-size:16px}
 .filar a{margin-top:auto;font-weight:600;font-size:15px;color:var(--grafit)}
+/* jednakowe kafelki filarow na komputerze, telefon bez zmian */
+@media (min-width:621px){.filary{grid-auto-rows:1fr}}
 @media (max-width:980px){.filary{grid-template-columns:1fr 1fr}}
 @media (max-width:620px){.filary{grid-template-columns:1fr}}
 /* karta produktu */
@@ -436,7 +439,7 @@ details.akord .w p+p{margin-top:10px}
 
 <section class="sek paczka" id="paczka" aria-label="Świąteczna paczka">
  <div class="k">
-  <figure><img src="img/z/paczka-1200.webp" srcset="img/z/paczka-600.webp 600w, img/z/paczka-900.webp 900w, img/z/paczka-1200.webp 1200w, img/z/paczka-1600.webp 1600w" sizes="(min-width:900px) 45vw, 92vw" width="3024" height="4032" alt="Świąteczna paczka Cudovero: kosmetyki Alchemy w kartonie z kartką z życzeniami" loading="lazy"></figure>
+  <figure class="poz"><img src="img/z/paczka-zaw-1200.webp" srcset="img/z/paczka-zaw-600.webp 600w, img/z/paczka-zaw-900.webp 900w, img/z/paczka-zaw-1200.webp 1200w, img/z/paczka-zaw-1600.webp 1600w" sizes="(min-width:900px) 45vw, 92vw" width="4032" height="3024" alt="Zawartość świątecznej paczki Cudovero: Alchemy Crème, Sérum i Élixir z kartką „Spokojnych Świąt”" loading="lazy"></figure>
   <div>
    <h2 style="color:#fff">Dla Przyjaciół Cudovero</h2>
    <p style="margin-top:14px;font-size:19px;color:#fff">Świąteczna paczka prezentowa z rabatem i bezpłatną dostawą.</p>
